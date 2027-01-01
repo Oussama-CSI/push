@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   simple.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ouel-gom <ouel-gom@student.42.fr>          +#+  +:+       +#+        */
+/*   By: faassila <faassila@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/31 10:04:41 by ouel-gom          #+#    #+#             */
-/*   Updated: 2026/12/31 17:14:28 by ouel-gom         ###   ########.fr       */
+/*   Updated: 2027/01/01 20:32:44 by faassila         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,20 +33,18 @@ static t_node	*find_target(t_node *stack_b, int value)
 
 static void	b_to_top(t_node **stack_b, t_node *target, t_bench *bench)
 {
-	if (stack_size_list(target) > stack_size_list(*stack_b) / 2)
+	if (lstsize(target) > lstsize(*stack_b) / 2)
 	{
 		while (*stack_b != target)
 			rb(stack_b, bench);
 	}
-	while (*stack_b != target)
+	while (*stack_b != target)		
 		rrb(stack_b, bench);
 }
 
 void	insertion_sort(t_node **stack_a, t_node **stack_b, t_bench *bench)
 {
-	if (!stack_a || !stack_b || is_sorted(*stack_a))
-		return ;
-	if (stack_size_list(*stack_a) <= 5)
+	if (lstsize(*stack_a) <= 5)
 	{
 		sort_small(stack_a, stack_b, bench);
 		return ;

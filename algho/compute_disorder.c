@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   compute_disorder.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ouel-gom <ouel-gom@student.42.fr>          +#+  +:+       +#+        */
+/*   By: faassila <faassila@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/21 17:46:04 by ouel-gom          #+#    #+#             */
-/*   Updated: 2026/12/22 11:26:02 by ouel-gom         ###   ########.fr       */
+/*   Updated: 2027/01/01 11:36:01 by faassila         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,15 +37,4 @@ double	compute_disorder(t_node *stack_a)
 	if (total_pair == 0)
 		return (0.0);
 	return ((double)mistakes / total_pair);
-}
-
-void	adaptive_sort(t_node **stack_a, t_node **stack_b,
-		double disorder, t_bench *bench)
-{
-	if (disorder < 0.2)
-		insertion_sort(stack_a, stack_b, bench);
-	else if (disorder < 0.5)
-		chunk_sort(stack_a, stack_b, bench);
-	else
-		radix_sort(stack_a, stack_b, bench);
 }

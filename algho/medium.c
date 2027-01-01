@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   medium.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ouel-gom <ouel-gom@student.42.fr>          +#+  +:+       +#+        */
+/*   By: faassila <faassila@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/31 09:52:45 by ouel-gom          #+#    #+#             */
-/*   Updated: 2026/12/31 17:10:26 by ouel-gom         ###   ########.fr       */
+/*   Updated: 2027/01/01 11:33:41 by faassila         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ static void	push_chunks(t_node **stack_a, t_node **stack_b, t_bench *bench)
 	int	pushed;
 	int	rank;
 
-	range = ft_sqrt(stack_size_list(*stack_a)) * 3 / 2;
+	range = ft_sqrt(lstsize(*stack_a)) * 3 / 2;
 	pushed = 0;
 	while (*stack_a)
 	{
@@ -44,8 +44,8 @@ static void	push_back(t_node **stack_a, t_node **stack_b, t_bench *bench)
 	while (*stack_b)
 	{
 		max = find_max(*stack_b);
-		half = stack_size_list(*stack_b) / 2;
-		if (stack_size_list(max) > half)
+		half = lstsize(*stack_b) / 2;
+		if (lstsize(max) > half)
 		{
 			while (*stack_b != max)
 				rb(stack_b, bench);
@@ -60,7 +60,7 @@ void	chunk_sort(t_node **stack_a, t_node **stack_b, t_bench *bench)
 {
 	if (!stack_a || !stack_b || is_sorted(*stack_a))
 		return ;
-	if (stack_size_list(*stack_a) <= 5)
+	if (lstsize(*stack_a) <= 5)
 		sort_small(stack_a, stack_b, bench);
 	else
 	{
