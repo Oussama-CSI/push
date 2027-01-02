@@ -3,14 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   simple.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ouel-gom <ouel-gom@student.42.fr>          +#+  +:+       +#+        */
+/*   By: faassila <faassila@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/31 10:04:41 by ouel-gom          #+#    #+#             */
-<<<<<<< HEAD
-/*   Updated: 2027/01/02 15:50:26 by faassila         ###   ########.fr       */
-=======
-/*   Updated: 2027/01/02 15:04:18 by ouel-gom         ###   ########.fr       */
->>>>>>> 3c47a16e1a3eb37336725f7b6fbf6cfb57f4485b
+/*   Updated: 2027/01/02 17:51:36 by faassila         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,7 +36,7 @@ static void	b_to_top(t_node **stack_b, t_node *target, t_bench *bench)
 	if (lstsize(target) > lstsize(*stack_b) / 2)
 	{
 		while (*stack_b != target)
-			rb(*stack_b, bench);
+			rb(stack_b, bench);
 	}
 	while (*stack_b != target)
 		rrb(stack_b, bench);

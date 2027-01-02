@@ -71,13 +71,8 @@ int		count_smaller(t_node *stack, int value);
 int		ft_sqrt(int n);
 /* Complex algorithm */
 void complex(t_node **stack_a, t_node **stack_b, t_bench *op);
-<<<<<<< HEAD
 int get_max_bits(int size);
 unsigned int  get_mask(int max_bits);
-=======
-unsigned int  get_mask(int max_bits);
-int get_max_bits(int size);
->>>>>>> 3c47a16e1a3eb37336725f7b6fbf6cfb57f4485b
 
 /* About stack */
 double	compute_disorder(t_node *stack_a);
@@ -99,15 +94,9 @@ void	rra(t_node **stack_a, t_bench *bench);
 void	rrb(t_node **stack_b, t_bench *bench);
 void	rrr(t_node **stack_a, t_node **stack_b, t_bench *bench);
 t_node *rotate(t_node *lst);
-<<<<<<< HEAD
 void ra(t_node **stack_a, t_bench *op);
 void rb(t_node **stack_b, t_bench *op);
 void rr(t_node **stack_a, t_node **stack_b, t_bench *op);
-=======
-void ra(t_node *stack_a, t_bench *op);
-void rb(t_node *stack_b, t_bench *op);
-void rr(t_node *stack_a, t_node *stack_b, t_bench *op);
->>>>>>> 3c47a16e1a3eb37336725f7b6fbf6cfb57f4485b
 t_node *swap(t_node *lst);
 void	sa(t_node **stack_a, t_bench *bench);
 void	sb(t_node **stack_b, t_bench *bench);

@@ -31,11 +31,7 @@ void rb(t_node **stack_b, t_bench *op)
     op->ra++;
     print_string("rb\n");
 }
-<<<<<<< HEAD
 void rr(t_node **stack_a, t_node **stack_b, t_bench *op)
-=======
-void rr(t_node *stack_a, t_node *stack_b, t_bench *op)
->>>>>>> 3c47a16e1a3eb37336725f7b6fbf6cfb57f4485b
 {
     ra(stack_a, op);
     rb(stack_b, op);

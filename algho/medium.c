@@ -3,14 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   medium.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ouel-gom <ouel-gom@student.42.fr>          +#+  +:+       +#+        */
+/*   By: faassila <faassila@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/31 09:52:45 by ouel-gom          #+#    #+#             */
-<<<<<<< HEAD
-/*   Updated: 2027/01/02 15:41:38 by faassila         ###   ########.fr       */
-=======
-/*   Updated: 2027/01/02 15:04:04 by ouel-gom         ###   ########.fr       */
->>>>>>> 3c47a16e1a3eb37336725f7b6fbf6cfb57f4485b
+/*   Updated: 2027/01/02 17:50:45 by faassila         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,11 +28,11 @@ static void	push_chunks(t_node **stack_a, t_node **stack_b, t_bench *bench)
 		{
 			pb(stack_a, stack_b, bench);
 			if (rank < pushed && (*stack_b)->next)
-				rb(*stack_b, bench);
+				rb(stack_b, bench);
 			pushed++;
 		}
 		else
-			ra(*stack_a, bench);
+			ra(stack_a, bench);
 	}
 }
 
@@ -52,7 +48,7 @@ static void	push_back(t_node **stack_a, t_node **stack_b, t_bench *bench)
 		if (lstsize(max) > half)
 		{
 			while (*stack_b != max)
-				rb(*stack_b, bench);
+				rb(stack_b, bench);
 		}
 		while (*stack_b != max)
 			rrb(stack_b, bench);

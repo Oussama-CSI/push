@@ -3,14 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   simple_utils.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ouel-gom <ouel-gom@student.42.fr>          +#+  +:+       +#+        */
+/*   By: faassila <faassila@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/30 11:39:47 by ouel-gom          #+#    #+#             */
-<<<<<<< HEAD
-/*   Updated: 2027/01/02 15:41:56 by faassila         ###   ########.fr       */
-=======
-/*   Updated: 2027/01/02 15:01:47 by ouel-gom         ###   ########.fr       */
->>>>>>> 3c47a16e1a3eb37336725f7b6fbf6cfb57f4485b
+/*   Updated: 2027/01/02 17:52:04 by faassila         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -54,7 +50,7 @@ static void	min_to_top(t_node **stack_a, t_bench *bench)
 		i++;
 	}
 	while (*stack_a != min && position <= i / 2)
-		ra(*stack_a, bench);
+		ra(stack_a, bench);
 	while (*stack_a != min)
 		rra(stack_a, bench);
 }
