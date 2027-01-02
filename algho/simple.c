@@ -6,7 +6,7 @@
 /*   By: faassila <faassila@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/31 10:04:41 by ouel-gom          #+#    #+#             */
-/*   Updated: 2027/01/01 20:32:44 by faassila         ###   ########.fr       */
+/*   Updated: 2027/01/02 11:00:30 by faassila         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,20 +14,20 @@
 
 static t_node	*find_target(t_node *stack_b, int value)
 {
-	t_node	*target;
 	t_node	*current;
+	t_node	*target;
 
 	target = NULL;
 	current = stack_b;
 	while (current)
 	{
-		if (current->data < value
-			&& (!target || current->data > target->data))
+		if (current->data < value &&
+			(!target || current->data > target->data))
 			target = current;
 		current = current->next;
 	}
 	if (!target)
-		return (find_max(stack_b));
+		target = find_max(stack_b);
 	return (target);
 }
 
@@ -38,13 +38,15 @@ static void	b_to_top(t_node **stack_b, t_node *target, t_bench *bench)
 		while (*stack_b != target)
 			rb(stack_b, bench);
 	}
-	while (*stack_b != target)		
+	while (*stack_b != target)
 		rrb(stack_b, bench);
 }
 
 void	insertion_sort(t_node **stack_a, t_node **stack_b, t_bench *bench)
 {
-	if (lstsize(*stack_a) <= 5)
+	if (!stack_a || !stack_b || is_sorted(*stack_a))
+		return ;
+	if (lst_size(*stack_a) <= 5)
 	{
 		sort_small(stack_a, stack_b, bench);
 		return ;
@@ -55,7 +57,9 @@ void	insertion_sort(t_node **stack_a, t_node **stack_b, t_bench *bench)
 			b_to_top(stack_b, find_target(*stack_b, (*stack_a)->data), bench);
 		pb(stack_a, stack_b, bench);
 	}
-	b_to_top(stack_b, find_max(*stack_b), bench);
 	while (*stack_b)
+	{
+		b_to_top(stack_b, find_max(*stack_b), bench);
 		pa(stack_a, stack_b, bench);
+	}
 }

@@ -108,15 +108,15 @@ int	*store_numbers(int ac, char *av[], int *size, t_parse_flags *flags)
 	}
 	return (store_nbrs.arr);
 }
-int main(int ac, char *av[])
-{
-    int size = 0;
-    t_parse_flags flags;
-    int *arr = store_numbers(ac, av, &size, &flags);
-    int i = 0;
-    while(i < size)
-    {
-        printf("%d\n",arr[i]);
-        i++;
-    }
-}
+// int main(int ac, char *av[])
+// {
+//     int size = 0;
+//     t_parse_flags flags;
+//     int *arr = store_numbers(ac, av, &size, &flags);
+//     int i = 0;
+//     while(i < size)
+//     {
+//         printf("%d\n",arr[i]);
+//         i++;
+//     }
+// }

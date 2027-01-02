@@ -27,12 +27,6 @@ typedef struct st_store_numbers
 	int	fill;
 }	t_store_nbrs;
 
-typedef struct st_max_data
-{
-	int	position;
-	int	max;
-}	t_max_data;
-
 typedef struct st_count_args
 {
 	int	count_args;
@@ -79,31 +73,37 @@ int		ft_sqrt(int n);
 void complex(t_node **stack_a, t_node **stack_b, t_bench *op);
 
 /* About stack */
-float calculate_disorder(int *arr, int size);
+double	compute_disorder(t_node *stack_a);
 void adaptive(t_node **stack_a, t_node **stack_b, t_bench *op);
 void init_stack(t_node **stack_a, int size, int *arr);
 void get_algo(char *algho, t_node **stack_a, t_node **stack_b,t_bench *op);
 void print_string(char *s);
 t_node *ft_lstlast(t_node *lst);
-int lstsize(t_node *lst);
-/*Operations*/
-// push
-void push(t_node **push_from, t_node **push_in);
-void pa(t_node **stack_a, t_node **stack_b, t_bench *op, int bench);
-void pb(t_node **stack_a, t_node **stack_b, t_bench *op,int bench);
-// rotate
 void ft_lstadd_front(t_node **lst, t_node *new);
+int lstsize(t_node *lst);
+
+/*Operations*/
+void push(t_node **push_from, t_node **push_in);
+void pa(t_node **stack_a, t_node **stack_b, t_bench *op);
+void pb(t_node **stack_a, t_node **stack_b, t_bench *op);
+
 t_node *reverse_rotate(t_node *lst);
+void	rra(t_node **stack_a, t_bench *bench);
+void	rrb(t_node **stack_b, t_bench *bench);
+void	rrr(t_node **stack_a, t_node **stack_b, t_bench *bench);
 t_node *rotate(t_node *lst);
+void ra(t_node *stack_a, t_bench *op);
+void rb(t_node *stack_b, t_bench *op);
+void rr(t_node *stack_a, t_node *stack_b, t_bench op);
 t_node *swap(t_node *lst);
+void	sa(t_node **stack_a, t_bench *bench);
+void	sb(t_node **stack_b, t_bench *bench);
+void	ss(t_node **stack_a, t_node **stack_b, t_bench *bench);
+/* Bench */
 void print_disorder(float disorder);
-
-
-
-
-
-
-
+void	printnbr(int dis);
+void strategy(char *flag, double disorder);
+void print_bench(double disorder, char *flag, t_bench *op);
 
 
 #endif

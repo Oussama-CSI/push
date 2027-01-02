@@ -6,7 +6,7 @@
 /*   By: faassila <faassila@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/30 11:39:47 by ouel-gom          #+#    #+#             */
-/*   Updated: 2027/01/01 15:22:49 by faassila         ###   ########.fr       */
+/*   Updated: 2027/01/02 10:59:46 by faassila         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -83,15 +83,3 @@ void	sort_small(t_node **stack_a, t_node **stack_b, t_bench *bench)
 	while (*stack_b)
 		pa(stack_a, stack_b, bench);
 }
-// simple
-// med
-// part parsing
-// bonus
-// sa rr
-
-// complex
-// part parsing
-// bench
-//  r  p
-// adaptive
-

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   swap.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ouel-gom <ouel-gom@student.42.fr>          +#+  +:+       +#+        */
+/*   By: faassila <faassila@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/22 12:39:04 by ouel-gom          #+#    #+#             */
-/*   Updated: 2026/12/22 12:39:48 by ouel-gom         ###   ########.fr       */
+/*   Updated: 2027/01/02 11:15:31 by faassila         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,8 +37,7 @@ void	sa(t_node **stack_a, t_bench *bench)
 	if (!stack_a || !*stack_a || !(*stack_a)->next)
 		return ;
 	*stack_a = swap(*stack_a);
-	if (bench)
-		bench->sa++;
+	bench->sa++;
 	write(1, "sa\n", 3);
 }
 
@@ -47,8 +46,7 @@ void	sb(t_node **stack_b, t_bench *bench)
 	if (!stack_b || !*stack_b || !(*stack_b)->next)
 		return ;
 	*stack_b = swap(*stack_b);
-	if (bench)
-		bench->sb++;
+	bench->sb++;
 	write(1, "sb\n", 3);
 }
 
@@ -62,7 +60,6 @@ void	ss(t_node **stack_a, t_node **stack_b, t_bench *bench)
 		*stack_a = swap(*stack_a);
 	if ((*stack_b)->next)
 		*stack_b = swap(*stack_b);
-	if (bench)
-		bench->ss++;
+	bench->ss++;
 	write(1, "ss\n", 3);
 }

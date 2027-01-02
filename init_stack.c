@@ -1,6 +1,6 @@
 #include "push_swap.h"
 
-void ft_lstadd_back(t_node **lst, t_node *new)
+static void ft_lstadd_back(t_node **lst, t_node *new)
 {
     if(!new || !lst) return;
     if(*lst == NULL)
@@ -17,7 +17,7 @@ h->next = new;
 new->prev = h;
 new->next = NULL;
 }
-t_node*ft_lstnew(int content)
+static *ft_lstnew(int content)
 {
     t_node *new_node = malloc(sizeof(t_node));
     if(!new_node) return NULL;

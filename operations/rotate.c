@@ -1,5 +1,12 @@
 #include "../push_swap.h"
 
+t_node *ft_lstlast(t_node *lst)
+{
+    if (lst == NULL) return NULL;
+    while(lst->next)
+    lst = lst->next;
+return lst;
+}
 t_node *rotate(t_node *lst)
 {
     if(!lst || !lst->next) return lst;
@@ -28,4 +35,5 @@ void rr(t_node *stack_a, t_node *stack_b, t_bench op)
 {
     void ra(stack_a, op);
     void rb(stack_b, op);
+    print_string("rr\n");
 }

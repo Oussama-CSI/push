@@ -1,27 +1,24 @@
 #include "../push_swap.h"
 
-int find_position(int nbr_to_push, int *chunk, int lst_size)
+void assign_position(t_node *stack_a)
 {
-    int i;
-
-    i = 0;
-    while (i < lst_size)
+    t_node *hold_stack_a = stack_a;
+    t_node *temp;
+    int fix;
+    int position;
+    while(stack_a)
     {
-        if (chunk[i] == nbr_to_push)
-            return (i);
-        i++;
-    }
-    return (-1);
-}
-void    assign_position(t_node *stack_a, int *chunk, int lst_size)
-{
-    t_node  *curr;
-
-    curr = stack_a;
-    while (curr)
-    {
-        curr->index = find_position(curr->data, chunk, lst_size);
-        curr = curr->next;
+        position = 0;
+        fix = stack_a->data;
+        temp = hold_stack_a;
+        while(temp)
+        {
+            if(fix > temp->data)
+                position++;
+            temp = temp->next;
+        }
+        stack_a->index = position;
+        stack_a = stack_a->next;
     }
 }
 void push_to_a(t_node **stack_b, t_node **stack_a, int *i, int *count, t_bench *op)
@@ -74,61 +71,10 @@ void sort_stack_a(int max_bits,t_node **stack_b, t_node **stack_a, t_bench *op)
 void complex(t_node **stack_a, t_node **stack_b, t_bench *op)
 {
 int size;
-int *arr;
 int max_bits;
 
 size = lstsize(*stack_a);
-arr = malloc(size * sizeof(int));
 max_bits = get_max_bits(size);
-if(!arr)
-    return ;
-fill_chunk(size, *stack_a, arr);
-assign_position(*stack_a, arr,size);
+assign_position(*stack_a);
 sort_stack_a(max_bits,stack_b,stack_a,op);
-free(arr);
 }
-
-// while (current) 
-// {
-//     compar = stack
-//     while (compar)
-//     {
-//         if (compar->data < current->data)
-//             position++
-//         compar = compar->next;
-//     }
-//     current->index = positon;
-//     current = current->next;
-// }
-
-// int 
-// while(index < i)
-// {
-//     if(arr[index] == stack_data) return 1;
-//     index++;
-
-// }
-// return 0;
-// void ft_sort(stack)
-// {
-//     arr = stack // 1 -9 2 3
-//     int arr[lstsize];
-//     int i = 0;
-//     while (arr)
-//     {
-//         min = int_max;
-//         while (stack)
-//         {
-//             if (min > stack->data && !in_arr(arr, i,stack->data))
-//                 min = stack_data;
-
-
-//         }
-//         arr[i] = min 
-//         i++;
-
-//     }
-// }
-
-
-
