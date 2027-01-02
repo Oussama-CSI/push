@@ -31,10 +31,10 @@ static int total_operations(t_bench *op)
     return op->pa + op->pb + op->ra + op->rb + op->rra + op->rrb + op->sa + op->sb;
 }
 
-void print_bench(double disorder, char *flag, t_bench *op)
+void print_bench(double disorder, char *flag, t_bench *op, int size)
 {
     print_disorder(disorder);
-    strategy(flag,disorder);
+    strategy(flag,disorder,size);
     write(2,"\n",1);
     printnbr(total_operations(op));
     write(2,"\n",1);

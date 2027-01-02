@@ -19,19 +19,23 @@ t_node *rotate(t_node *lst)
     next_node->prev = NULL;
     return next_node;
 }
-void ra(t_node *stack_a, t_bench *op)
+void ra(t_node **stack_a, t_bench *op)
 {
-    stack_a = rotate(stack_a);
+    *stack_a = rotate(*stack_a);
     op->ra++;
     print_string("ra\n");
 }
-void rb(t_node *stack_b, t_bench *op)
+void rb(t_node **stack_b, t_bench *op)
 {
-    stack_b = rotate(stack_b);
+    *stack_b = rotate(*stack_b);
     op->ra++;
     print_string("rb\n");
 }
+<<<<<<< HEAD
+void rr(t_node **stack_a, t_node **stack_b, t_bench *op)
+=======
 void rr(t_node *stack_a, t_node *stack_b, t_bench *op)
+>>>>>>> 3c47a16e1a3eb37336725f7b6fbf6cfb57f4485b
 {
     ra(stack_a, op);
     rb(stack_b, op);

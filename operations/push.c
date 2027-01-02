@@ -1,5 +1,20 @@
 #include "../push_swap.h"
 
+void ft_lstadd_front(t_node **lst, t_node *new)
+{
+    if(!new  || !lst) return;
+    if(*lst == NULL)
+    {
+        new->prev = NULL;
+        new->next = NULL;
+        *lst = new; 
+        return;
+    }
+    new->prev = NULL;
+    new->next = *lst;
+    (*lst)->prev = new;
+    *lst = new; 
+}
 void push(t_node **push_from, t_node **push_in)
 {
     if (!push_from || !push_in || !*push_from)

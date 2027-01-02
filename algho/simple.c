@@ -6,7 +6,11 @@
 /*   By: ouel-gom <ouel-gom@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/31 10:04:41 by ouel-gom          #+#    #+#             */
+<<<<<<< HEAD
+/*   Updated: 2027/01/02 15:50:26 by faassila         ###   ########.fr       */
+=======
 /*   Updated: 2027/01/02 15:04:18 by ouel-gom         ###   ########.fr       */
+>>>>>>> 3c47a16e1a3eb37336725f7b6fbf6cfb57f4485b
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -57,9 +61,7 @@ void	insertion_sort(t_node **stack_a, t_node **stack_b, t_bench *bench)
 			b_to_top(stack_b, find_target(*stack_b, (*stack_a)->data), bench);
 		pb(stack_a, stack_b, bench);
 	}
+	b_to_top(stack_b, find_max(*stack_b), bench);
 	while (*stack_b)
-	{
-		b_to_top(stack_b, find_max(*stack_b), bench);
 		pa(stack_a, stack_b, bench);
-	}
 }

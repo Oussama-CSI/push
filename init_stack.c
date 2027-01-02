@@ -17,7 +17,7 @@ h->next = new;
 new->prev = h;
 new->next = NULL;
 }
-static *ft_lstnew(int content)
+static t_node *ft_lstnew(int content)
 {
     t_node *new_node = malloc(sizeof(t_node));
     if(!new_node) return NULL;
@@ -41,6 +41,7 @@ void ft_lstclear(t_node **lst){
     }
     *lst = NULL;
 }
+
 void init_stack(t_node **stack_a, int size, int *arr)
 {
     int i;
