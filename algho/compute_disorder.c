@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   compute_disorder.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: faassila <faassila@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: ouel-gom <ouel-gom@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/21 17:46:04 by ouel-gom          #+#    #+#             */
-/*   Updated: 2027/01/01 11:36:01 by faassila         ###   ########.fr       */
+/*   Updated: 2027/01/02 14:46:17 by ouel-gom         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
+#include "../push_swap.h"
 
 double	compute_disorder(t_node *stack_a)
 {

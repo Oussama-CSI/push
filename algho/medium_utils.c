@@ -6,11 +6,11 @@
 /*   By: ouel-gom <ouel-gom@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/31 09:53:10 by ouel-gom          #+#    #+#             */
-/*   Updated: 2026/12/31 17:10:22 by ouel-gom         ###   ########.fr       */
+/*   Updated: 2027/01/02 14:47:33 by ouel-gom         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
+#include "../push_swap.h"
 
 int	is_sorted(t_node *stack)
 {

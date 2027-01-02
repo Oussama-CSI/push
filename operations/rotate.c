@@ -31,9 +31,9 @@ void rb(t_node *stack_b, t_bench *op)
     op->ra++;
     print_string("rb\n");
 }
-void rr(t_node *stack_a, t_node *stack_b, t_bench op)
+void rr(t_node *stack_a, t_node *stack_b, t_bench *op)
 {
-    void ra(stack_a, op);
-    void rb(stack_b, op);
+    ra(stack_a, op);
+    rb(stack_b, op);
     print_string("rr\n");
 }

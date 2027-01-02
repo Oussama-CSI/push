@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   swap.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: faassila <faassila@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: ouel-gom <ouel-gom@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/22 12:39:04 by ouel-gom          #+#    #+#             */
-/*   Updated: 2027/01/02 11:15:31 by faassila         ###   ########.fr       */
+/*   Updated: 2027/01/02 15:05:50 by ouel-gom         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
+#include "../push_swap.h"
 
 t_node	*swap(t_node *head)
 {

@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   reverse_rotate.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: faassila <faassila@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: ouel-gom <ouel-gom@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/22 11:43:00 by ouel-gom          #+#    #+#             */
-/*   Updated: 2027/01/02 11:15:06 by faassila         ###   ########.fr       */
+/*   Updated: 2027/01/02 15:00:07 by ouel-gom         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
+#include "../push_swap.h"
 
 t_node	*reverse_rotate(t_node *head)
 {

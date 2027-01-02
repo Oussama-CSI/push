@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   simple.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: faassila <faassila@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: ouel-gom <ouel-gom@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/31 10:04:41 by ouel-gom          #+#    #+#             */
-/*   Updated: 2027/01/02 11:00:30 by faassila         ###   ########.fr       */
+/*   Updated: 2027/01/02 15:04:18 by ouel-gom         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
- #include "push_swap.h"
+ #include "../push_swap.h"
 
 static t_node	*find_target(t_node *stack_b, int value)
 {
@@ -36,7 +36,7 @@ static void	b_to_top(t_node **stack_b, t_node *target, t_bench *bench)
 	if (lstsize(target) > lstsize(*stack_b) / 2)
 	{
 		while (*stack_b != target)
-			rb(stack_b, bench);
+			rb(*stack_b, bench);
 	}
 	while (*stack_b != target)
 		rrb(stack_b, bench);
@@ -46,7 +46,7 @@ void	insertion_sort(t_node **stack_a, t_node **stack_b, t_bench *bench)
 {
 	if (!stack_a || !stack_b || is_sorted(*stack_a))
 		return ;
-	if (lst_size(*stack_a) <= 5)
+	if (lstsize(*stack_a) <= 5)
 	{
 		sort_small(stack_a, stack_b, bench);
 		return ;

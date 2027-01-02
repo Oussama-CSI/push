@@ -71,6 +71,8 @@ int		count_smaller(t_node *stack, int value);
 int		ft_sqrt(int n);
 /* Complex algorithm */
 void complex(t_node **stack_a, t_node **stack_b, t_bench *op);
+unsigned int  get_mask(int max_bits);
+int get_max_bits(int size);
 
 /* About stack */
 double	compute_disorder(t_node *stack_a);
@@ -94,13 +96,13 @@ void	rrr(t_node **stack_a, t_node **stack_b, t_bench *bench);
 t_node *rotate(t_node *lst);
 void ra(t_node *stack_a, t_bench *op);
 void rb(t_node *stack_b, t_bench *op);
-void rr(t_node *stack_a, t_node *stack_b, t_bench op);
+void rr(t_node *stack_a, t_node *stack_b, t_bench *op);
 t_node *swap(t_node *lst);
 void	sa(t_node **stack_a, t_bench *bench);
 void	sb(t_node **stack_b, t_bench *bench);
 void	ss(t_node **stack_a, t_node **stack_b, t_bench *bench);
 /* Bench */
-void print_disorder(float disorder);
+void print_disorder(double disorder);
 void	printnbr(int dis);
 void strategy(char *flag, double disorder);
 void print_bench(double disorder, char *flag, t_bench *op);

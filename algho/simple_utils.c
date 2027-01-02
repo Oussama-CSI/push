@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   simple_utils.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: faassila <faassila@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: ouel-gom <ouel-gom@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/30 11:39:47 by ouel-gom          #+#    #+#             */
-/*   Updated: 2027/01/02 10:59:46 by faassila         ###   ########.fr       */
+/*   Updated: 2027/01/02 15:01:47 by ouel-gom         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
+#include "../push_swap.h"
 
 t_node	*find_max(t_node *stack_b)
 {
@@ -50,7 +50,7 @@ static void	min_to_top(t_node **stack_a, t_bench *bench)
 		i++;
 	}
 	while (*stack_a != min && position <= i / 2)
-		ra(stack_a, bench);
+		ra(*stack_a, bench);
 	while (*stack_a != min)
 		rra(stack_a, bench);
 }
